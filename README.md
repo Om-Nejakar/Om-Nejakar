@@ -140,13 +140,13 @@ I'm a Computer Science and Engineering student at PES University passionate abou
 <!-- *************************************-->
 ## Contribution Graph
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Om-Nejakar&theme=github-compact&hide_border=true"/>
-</p>
+</p> -->
 <!-- ==================== SNAKE ==================== -->
 
-<!-- <br clear="both">
+<br clear="both">
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Om-Nejakar/Om-Nejakar/output/snake.svg" alt="snake animation"/>
-</p> -->
+</p>
